@@ -1,0 +1,2 @@
+C:/Users/Smart Store/Downloads/LiftRack_fixed/LiftRack_icon_fixed/LiftRack/android/app/.cxx/RelWithDebInfo/335l2v46/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Smart Store/Downloads/LiftRack_fixed/LiftRack_icon_fixed/LiftRack/android/app/.cxx/RelWithDebInfo/335l2v46/armeabi-v7a/CMakeFiles/rebuild_cache.dir
